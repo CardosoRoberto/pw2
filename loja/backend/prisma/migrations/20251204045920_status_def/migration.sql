@@ -1,0 +1,2 @@
+-- AlterTable
+ALTER TABLE `Product` MODIFY `status` TINYINT NOT NULL DEFAULT 1;
